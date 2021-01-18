@@ -37,6 +37,3 @@ The application uses Firebase Realtime Database which uses JSON objects. The vis
 
 
 [<- Back](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/wikis/Plan) | [Next ->](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/wikis/Outro)
->* **Matias Ruha**
->* **N4970**
->* **TTV19SMM**
