@@ -2,7 +2,7 @@
 The application has been developed to monitor daily hydration. The amount of hydration is calculated based on age and weight. The calculation is based on the [table](https://verneri.net/yleis/nesteen-tarve) which is based on the [Finnish Food Authority's National Nutrition Council](https://www.ruokavirasto.fi/en/themes/healthy-diet/national-nutrition-council/)'s [Recommendation for nutritional treatment](https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/ravitsemus--ja-ruokasuositukset/ravitsemushoito_netti_2.painos.pdf). The user sees information about their drinking during the day such as what is the average size of the drink, how much has been drunk in total and how much is needed for the daily goal. The new session starts when the calendar day changes. Each drink is stored with a timestamp on the Firebase. The log view shows 20 most recent log entries. Settings can be changed at any time. The nickname can be changed, the weight dropped or the age changed after the birthday. The user can delete all data stored by the application from the local memory of the mobile device and the Firebase database by pressing the "Clear" button. After that, no saved data is left from the user and it is completely safe to remove the application.
 
 
-[![combination.jpg](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/combination.jpg)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/combination.jpg)
+[![combination.jpg](https://github.com/ahurm/hydrapp/blob/master/images/combination.jpg)](https://github.com/ahurm/hydrapp/blob/master/images/combination.jpg)
 
 
 ### Development
@@ -28,12 +28,12 @@ External npm packages:
 #### Component tree
 This is a component tree of self-made React Native components to visualize structure of the application.  
 
-[![ComponentTree.png](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/ComponentTree.png)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/ComponentTree.png)
+[![ComponentTree.png](https://github.com/ahurm/hydrapp/blob/master/images/ComponentTree.png)](https://github.com/ahurm/hydrapp/blob/master/images/ComponentTree.png)
 
 #### Database
 The application uses Firebase Realtime Database which uses JSON objects. The visualization of the database is shown below.  
 
-[![DatabaseDiagram.jpg](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/DatabaseDiagram.jpg)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/DatabaseDiagram.jpg)
+[![DatabaseDiagram.jpg](https://github.com/ahurm/hydrapp/blob/master/images/DatabaseDiagram.jpg)](https://github.com/ahurm/hydrapp/blob/master/images/DatabaseDiagram.jpg)
 
 
 [<- Back](https://github.com/ahurm/hydrapp/wiki/Plan)
