@@ -28,4 +28,4 @@ The application is divided to three different pages.
 
 [![mockups.png](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/mockups.png)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/mockups.png)
 
-[<- Back](https://github.com/ahurm/hydrapp/wiki) | [Next ->](https://github.com/ahurm/hydrapp/wiki/Implementation)
+[<- Back](https://github.com/ahurm/hydrapp/wiki)
