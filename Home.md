@@ -3,8 +3,7 @@
 
  
 26.11.2020  
-Matias Ruha N4970  
-TTOW0635 Mobile Project  
+Matias Ruha 
 
 Source code on [Github repository](https://github.com/ahurm/hydrapp)  
 Demo video on [OneDrive](https://jamkstudent-my.sharepoint.com/:v:/g/personal/n4970_student_jamk_fi/Ec50On6yPU1NqHp0RCkVGKkBPGNnYKUZdKQCfYDNRSJb3Q?e=ba9Shg)  
