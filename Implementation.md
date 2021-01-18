@@ -36,4 +36,4 @@ The application uses Firebase Realtime Database which uses JSON objects. The vis
 [![DatabaseDiagram.jpg](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/DatabaseDiagram.jpg)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/DatabaseDiagram.jpg)
 
 
-[<- Back](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/wikis/Plan) | [Next ->](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/wikis/Outro)
+[<- Back](https://github.com/ahurm/hydrapp/wiki) | [Next ->](https://github.com/ahurm/hydrapp/wiki/Outro)
