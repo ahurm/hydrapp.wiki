@@ -11,5 +11,3 @@ Demo video on [OneDrive](https://jamkstudent-my.sharepoint.com/:v:/g/personal/n4
 Presentation on [OneDrive](https://jamkstudent-my.sharepoint.com/:v:/g/personal/n4970_student_jamk_fi/EdEXTIDVHb5EriY_TInOsOwBvf74i0H5-3okpA6cvIG91w?e=SbQZ5I)  
 
 [Next ->](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/wikis/Plan)
-
->* **[Matias Ruha](https://student.labranet.jamk.fi/~N4970/web_tekniikat/portfolio/index.html)**
