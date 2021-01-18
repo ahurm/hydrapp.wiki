@@ -13,5 +13,3 @@ Presentation on [OneDrive](https://jamkstudent-my.sharepoint.com/:v:/g/personal/
 [Next ->](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/wikis/Plan)
 
 >* **Matias Ruha**
->* **N4970**
->* **TTV19SMM**
