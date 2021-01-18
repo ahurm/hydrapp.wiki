@@ -14,18 +14,18 @@ An application that calculates your daily hydration need and allows you to monit
 
 ## Usage  
 
-[![usage-workflow.png](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/usage-workflow.png)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/usage-workflow.png)
+[![usage-workflow.png](https://github.com/ahurm/hydrapp/blob/master/images/usage-workflow.png)](https://github.com/ahurm/hydrapp/blob/master/images/usage-workflow.png)
 
 ## Database modeling
 
 The database is most likely going to be SQL database with three tables. It is used to store users' drinking logs.  
 
-[![database-design.png](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/database-design.png)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/database-design.png)
+[![database-design.png](https://github.com/ahurm/hydrapp/blob/master/images/database-design.png)](https://github.com/ahurm/hydrapp/blob/master/images/database-design.png)
 
 ## Mockups
 
 The application is divided to three different pages.  
 
-[![mockups.png](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/mockups.png)](https://gitlab.labranet.jamk.fi/N4970/mobile-project/-/raw/master/images/mockups.png)
+[![mockups.png](https://github.com/ahurm/hydrapp/blob/master/images/mockups.png)](https://github.com/ahurm/hydrapp/blob/master/images/mockups.png)
 
 [<- Back](https://github.com/ahurm/hydrapp/wiki) | [Next ->](https://github.com/ahurm/hydrapp/wiki/Implementation)
